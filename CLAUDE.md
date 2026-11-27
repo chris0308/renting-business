@@ -20,3 +20,8 @@ Wants to start a side business (副業) while studying. Unsure what they are pas
 # Constraints
 
 - Side business only (limited time as a student); budget not yet specified
+
+# Decisions
+
+- Chosen direction: start with a paid newsletter (付費電子報); research-for-hire is a later add-on.
+- Topic and weekly time budget: TBD.
